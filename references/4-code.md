@@ -15,7 +15,7 @@
 4. **Verify before reporting (no per-milestone review check):**
    - Write small, focused unit tests for real business logic, state machines, and migrations.
    - Run typecheck, lint, unit tests, and production build.
-   - Run `playwright-cli` / Playwright acceptance & exploratory checks **strictly headless** (never `--headed`), saving screenshots and checking alignment (`snapshot --boxes`). Assert **real visual/frame changes on click across every app mode** (not only `localStorage` flips or one happy-path mode).
+   - Run scripted Playwright acceptance checks **strictly headless** (never `--headed`), checking alignment (`snapshot --boxes`). Do hands-on exploratory clicking and review screenshots in a **visible Orca browser tab** when running inside Orca, so the owner can watch (see `references/design-craft.md`). Assert **real visual/frame changes on click across every app mode** (not only `localStorage` flips or one happy-path mode).
    - **Ports:** a solo worker uses port 3000; parallel workers use their track's port from the plan (3001, 3002, …). Check it's free first and stop the server when done.
 5. **Secrets:** read keys from env vars only; add any new var to `.env.example` (names only, no values). Never commit `.env*` files (except `.env.example`) or paste keys into code, tests, or docs.
 6. **Commit cleanly** with Conventional Commits. **Do NOT push.**
