@@ -1,19 +1,20 @@
 # Shared Agent Rules
 
-Keep this file small. Put build/UI workflows inside the `workflow` skill rather than duplicating them here.
+A one-time starter: copy it to `~/.codex/AGENTS.md`, then that copy is yours to edit (this template won't track it).
+Keep it small. Build/UI rules live in the `workflow` skill, so this file only points there and never repeats them.
 For Claude Code, put `@~/.codex/AGENTS.md` in `~/.claude/CLAUDE.md` so both tools share one rules file.
 
 ## Building and UI
 
 For any new app, feature, or UI work, use the **`workflow`** skill (`workflow/SKILL.md`, stage playbooks in `workflow/references/1-research.md` through `6-ship.md`, and shared UI craft/browser rules in `workflow/references/design-craft.md`).
 - Follow only the requested stage and read its `references/` file before starting.
-- Always run Playwright / browser checks strictly headless (never `--headed`). Serve live previews on port 3000 when free.
+- Ports, headless browser checks and secrets rules are in the skill's Shared Rules.
 
 ## Optional Long-Term Memory (Obsidian Wiki)
 
 If an Obsidian wiki vault is configured in your environment:
 - Read `hot.md` and `_meta/profile.md` (plus `_meta/todos.md` for open work) if vault memory was not injected at session start.
-- Before finishing any task that changed files or established durable preferences/decisions, run `/wiki-capture --quick` to stage reusable findings to `_raw/`.
+- Before finishing any task that changed files or established durable preferences/decisions, use the `wiki-capture` skill in quick mode to stage reusable findings to `_raw/`.
 
 ## Git Commit Messages
 

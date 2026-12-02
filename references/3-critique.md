@@ -4,8 +4,8 @@
 **Goal:** Catch architecture flaws, missing states, bloated scope, and weak parallel boundaries **before** the owner reviews the plan or any code is written.
 
 ## Checklist
-Critique `docs/PLAN.md` against the brief and `docs/RESEARCH.md`:
-1. **Tech stack & trade-offs:** are alternatives and limits honestly surfaced, or is unnecessary complexity sneaking in?
+Critique `docs/PLAN.md` (or `docs/plans/<feature>.md` on the Feature Path) against the brief and `docs/RESEARCH.md`:
+1. **Tech stack & trade-offs:** are alternatives and limits honestly surfaced, or is unnecessary complexity sneaking in? Are hosting, repo visibility and secrets handling decided?
 2. **Data integrity & edge cases:** migration safety, storage failures, race conditions, offline/reload behavior.
 3. **Missing screens or states:** empty, loading, error, narrow phone (320–390px), tablet widths (640–900px), panel density (are settings walls or cramped popovers baked into the plan?).
 4. **Milestone & track design:** are tracks cleanly bundled (not over-split into tiny worktrees), with unambiguous file ownership and core-before-UI wave order?

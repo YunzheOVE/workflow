@@ -15,9 +15,9 @@ It breaks software builds into **clean, fresh-worker stages** with **4 human dec
 | **3. Critique** | `references/3-critique.md` | Independent frontier reviewer, high effort | Automatic before Gate 3 (read-only critique of `docs/PLAN.md`) |
 | **4. Code** | `references/4-code.md` + `references/design-craft.md` | Frontier models, medium effort | Cohesive tracks (UI / core / docs), headless verification |
 | **5. Check** | `references/5-check.md` + `references/design-craft.md` | Independent frontier reviewer, medium effort | Exploratory Mode Matrix + visual craft audit (read-only) |
-| **6. Ship** | `references/6-ship.md` | Medium effort | **Gate 4 (Ship)** — final docs, live preview, explicit push approval |
+| **6. Ship** | `references/6-ship.md` | Medium effort | **Gate 4 (Ship)** — final docs, secrets check, explicit push approval, live-site smoke test + rollback |
 
-For small features or bug fixes in an existing app, use the **Fast Path** (skips Stages 1–3).
+For a big feature in an existing app, use the **Feature Path** (Plan → Critique → Code → Check → Ship, with the plan in `docs/plans/<feature>.md`). For small features or bug fixes, use the **Fast Path** (skips Stages 1–3).
 
 ---
 
@@ -70,6 +70,7 @@ Open any AI coding agent in your project repo and name **`workflow` + the stage*
 - **Stage 4 (Code):** `Use workflow Stage 4 (Code) for <track/scope> from docs/PLAN.md.`
 - **Stage 5 (Check):** `Use workflow Stage 5 (Check) on this branch.`
 - **Stage 6 (Ship):** `Use workflow Stage 6 (Ship).`
+- **Feature Path (Big feature, existing app):** `Use workflow Feature Path to plan <feature>.`
 - **Fast Path (Small fix/feature):** `Use workflow Fast Path to <fix/add X>.`
 
 Each stage hands off through files (`docs/RESEARCH.md`, `docs/PLAN.md`, code/tests) and ends with a **5-bullet Executive Summary** plus a copy-pasteable **Next stage prompt** for your next fresh session.
