@@ -23,40 +23,28 @@ For a big feature in an existing app, use the **Feature Path** (Plan → Critiqu
 
 ## Quick Install
 
-### Option 1: Skillshare (Recommended — syncs Claude, Codex, Cursor & Antigravity)
+### Option 1: Let your agent install it (any agent)
+
+Paste this into your AI coding agent (Claude Code, Codex, Cursor, Antigravity, Gemini, …):
+
+```text
+Install the `workflow` skill from https://github.com/YunzheOVE/workflow into your global skills folder (the whole repo: SKILL.md, references/ and templates/). Then offer to add the starter rules from templates/AGENTS.md to my global rules file.
+```
+
+Your agent knows where its own skills and rules live, so there are no paths to set up. To update later, ask it to "update the workflow skill from GitHub".
+
+### Option 2: Skillshare (one install, synced to every agent)
 
 ```bash
 skillshare install YunzheOVE/workflow
 skillshare sync
 ```
 
-Update later on any machine:
+Update later with `skillshare update --all && skillshare sync`.
 
-```bash
-skillshare update --all && skillshare sync
-```
+### First run
 
-### Option 2: Install Script (macOS / Linux / Windows)
-
-Uses Skillshare automatically if installed; otherwise copies `SKILL.md` and `references/` into your detected agent skill folders (`~/.claude/skills/workflow`, `~/.codex/skills/workflow`, `~/.cursor/skills/workflow`).
-
-**macOS / Linux:**
-```bash
-git clone https://github.com/YunzheOVE/workflow.git
-cd workflow
-./install.sh
-# Optional: also install the portable AGENTS.md starter if you don't have one
-./install.sh --with-agents-md
-```
-
-**Windows (PowerShell):**
-```powershell
-git clone https://github.com/YunzheOVE/workflow.git
-cd workflow
-.\install.ps1
-# Optional: also install the portable AGENTS.md starter if you don't have one
-.\install.ps1 -WithAgentsMd
-```
+The first time you use the skill, it checks whether your agent's global rules file mentions `workflow`. If not, it offers once to merge in the short starter from `templates/AGENTS.md`. This step is optional: agents find the skill from its description either way; the rules file just makes it always-on and adds commit rules.
 
 ---
 
@@ -92,9 +80,9 @@ Each stage hands off through files (`docs/RESEARCH.md`, `docs/PLAN.md`, code/tes
 
 ## Multi-Machine / Laptop Setup
 
-1. Install **Skillshare** and run `skillshare install YunzheOVE/workflow && skillshare sync`.
+1. Install the skill (either option above) on the new machine.
 2. Install any companion skills you want from the list above.
-3. Copy `templates/AGENTS.md` to `~/.codex/AGENTS.md` (and put `@~/.codex/AGENTS.md` in `~/.claude/CLAUDE.md` so Claude Code and Codex share one tiny global rules file).
+3. Bring your own global rules file over, or accept the first-run offer to start from `templates/AGENTS.md`.
 4. *(Optional)* Clone your Obsidian wiki vault if you use cross-session memory (`wiki-capture` / `wiki-query`).
 
 ---

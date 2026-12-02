@@ -1,8 +1,8 @@
 # Shared Agent Rules
 
-A one-time starter: copy it to `~/.codex/AGENTS.md`, then that copy is yours to edit (this template won't track it).
+A one-time starter for the global rules file your agent loads every session (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, or your agent's equivalent). The `workflow` skill offers to merge it in on first run; after that the file is yours to edit (this template won't track it).
 Keep it small. Build/UI rules live in the `workflow` skill, so this file only points there and never repeats them.
-For Claude Code, put `@~/.codex/AGENTS.md` in `~/.claude/CLAUDE.md` so both tools share one rules file.
+Using several agents? Keep one rules file and have the others import or point to it, so you edit rules in one place.
 
 ## Building and UI
 
