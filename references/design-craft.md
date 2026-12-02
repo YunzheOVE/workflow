@@ -14,7 +14,7 @@ Skill names are plain names; call them the way your agent does (see Shared Rules
 - **Visual warmth & cohesion:** one clear, intentional aesthetic per project (never generic boilerplate or mixed styles). Glass surfaces over scenes use a light veil + subtle blur + crisp top highlight and soft text shadow; never stack blurs.
 - **Calm density (no walls of controls):** split any settings or control panel with more than ~5 controls into clean tabs or sections so each view fits comfortably without scrolling.
 - **Dedicated space for primary lists:** queues, tasks, collections, or histories get their own spacious panel or view—never cram a full user list into a tiny popover.
-- **Zero raw OS chrome:** never use `[scrollbar-gutter:stable]` on styled side sheets, leave unstyled native Windows scrollbars showing, or drop raw native `<select>` dropdowns onto custom-styled panels.
+- **Zero raw OS chrome:** never use `[scrollbar-gutter:stable]` on styled side sheets, leave unstyled native OS scrollbars showing, or drop raw native `<select>` dropdowns onto custom-styled panels.
 - **Snappy, fluid transitions:** sheets, drawers, and modals must animate smoothly out of view (full off-screen slide + opacity fade, ~150–200 ms ease-out), never hanging visibly opaque while waiting to unmount. Press feedback (`scale(0.97)`), custom `ease-out` curves, no transition-property mismatches.
 - **Immediate visible feedback in every mode:** every clickable control or interactive scene object must produce an unmistakable visible reaction on click from **initial load (`p = 0`) AND across every app mode** (idle, running, paused, break), not only in `localStorage` or one happy-path state.
 - **Things stay put:** buttons, tabs, and headers never jump when state or content changes; pop-ups float over layouts without shifting them.
@@ -29,7 +29,7 @@ Skill names are plain names; call them the way your agent does (see Shared Rules
 - **Never pop up external desktop browser windows:** always run Playwright / `playwright-cli` scripts **headless** (never `--headed`).
 - **Let the owner watch (inside Orca):** whenever a worker starts its dev server and does hands-on browser work (exploratory clicking, trying modes, screenshots for review), it does it in a visible **Orca browser tab** in its own worktree: `orca tab create --url http://localhost:<port>/`, then `orca snapshot` / `orca click` / `orca fill` / `orca screenshot`, and `orca set device --name "iPhone 12"` for phone checks. Say the tab is open and which port it uses, so the owner can open that worker and watch live. Scripted Playwright suites stay headless (fast and repeatable); they don't need a tab.
 - **Outside Orca:** everything runs headless; share screenshots inline instead.
-- **Ports:** **3000** is the owner's live preview; parallel workers use their track's port from the plan (3001, 3002, …). Check the port is free first and stop the server when done.
+- **Ports:** solo workers and owner previews use port **3000**; parallel workers use their track's port from the plan (3001, 3002, …). Check the port is free first and stop the server when done.
 - **Live previews:** when the owner wants to inspect or watch live, serve on **port 3000**; inside Orca, open it in Orca's embedded browser (`orca tab create`, `orca snapshot`, `orca click`), otherwise tell the owner `http://localhost:3000/` is ready.
 - **Design options before coding:** show static visuals inline as screenshots (or Artifacts)—never ask the owner to spin up a localhost page just to look at a mockup.
 

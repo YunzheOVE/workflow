@@ -15,7 +15,7 @@ Lead `docs/PLAN.md` with a **1-Page "How It Works" Architecture & Stack Card** (
 - **Stack & Why:** 5-row table (Framework, Styling/UI, State/Logic, Persistence/Backend, Hosting/External APIs) + key trade-offs accepted. State the hosting target and repo visibility.
 - **Data Flow:** concise 5–8 line ASCII diagram showing how data moves from UI -> stores/services -> storage/API.
 - **Folder Map:** 1 line per top-level `src/` folder so the owner always knows where everything lives.
-- **Scope Cut ("Not in v1"):** explicit list of features intentionally deferred so v1 ships lean and sharp.
+- **Scope Cut ("Not in v1"):** explicit list of features intentionally deferred so v1 ships lean and sharp. Build only the abstractions v1 actually uses (do not scaffold multi-tenant or multi-room registries for a single v1 screen).
 
 Then include:
 - **Every Screen & State:** idle, active, empty, loading, error, and open panels—desktop and phone.
