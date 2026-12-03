@@ -3,7 +3,7 @@
 **Profile:** Frontier model, high effort. Fresh worker reading only the brief + `docs/RESEARCH.md` + `references/design-craft.md`.
 **Goal:** Give the owner full visibility and control over the **tech stack, architecture, hosting, scope, visual style, and every screen/panel layout** before a single line of code is written.
 
-On the **Feature Path**, write `docs/plans/<feature>.md` instead, covering only what the feature adds or changes; skip Step 1 unless the feature needs a new dependency or service.
+On the **Feature Path**, write `docs/plans/<feature>.md` instead, covering only what the feature adds or changes; skip Step 1 unless the feature needs a new dependency or service. Lead the feature plan with a short plain-English **"How It Works"** flow (3–6 steps: user trigger -> logic/state -> UI or storage, plus how it hooks into the existing app—no jargon) so the owner can picture the design before any code is written.
 
 ## Step 1 — Clarify Stack, Hosting & Trade-offs Before Locking (Mandatory)
 If the tech stack isn't already locked by the owner, present **2–3 realistic stack options with honest trade-offs** (framework, styling, state/storage or database, auth, cost, complexity, maintenance) and ask the owner to confirm their pick before finalizing the plan. Always ask, each with a recommendation:
