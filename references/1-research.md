@@ -32,4 +32,4 @@ Write `docs/RESEARCH.md` containing:
 5. **Source Coverage:** one short line listing which sources were used and which were skipped or blocked (and why), so the owner knows where the evidence is thin.
 
 ## Step 4 — Handoff (Owner Gate: Direction)
-Return a **5-bullet Executive Summary** naming the top insight, the 2–3 directions, and your recommendation so the owner picks the direction before Stage 2 (Plan) starts.
+Return a **short Executive Summary** naming the top insight, the 2–3 directions, and your recommendation so the owner picks the direction before Stage 2 (Plan) starts.

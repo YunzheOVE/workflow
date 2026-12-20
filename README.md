@@ -11,7 +11,7 @@ It breaks software builds into **clean, fresh-worker stages** with **4 human dec
 | Stage | Playbook | Profile | Human Gate |
 |---|---|---|---|
 | **1. Research** | `references/1-research.md` | Frontier model, high effort | **Gate 1 (Brief)** before starting -> **Gate 2 (Direction)** after research |
-| **2. Plan** | `references/2-plan.md` + `references/design-craft.md` | Frontier model, high effort | **Gate 3 (Plan, Stack Card & Static Layouts)** after Critique fixes |
+| **2. Plan** | `references/2-plan.md` + `references/design-craft.md` | Frontier model, high effort | **Gate 3 (Plan, Stack Summary & Static Layouts)** after Critique fixes |
 | **3. Critique** | `references/3-critique.md` | Independent frontier reviewer, high effort | Automatic before Gate 3 (read-only critique of `docs/PLAN.md`) |
 | **4. Code** | `references/4-code.md` + `references/design-craft.md` | Frontier models, medium effort | Cohesive tracks (UI / core / docs), headless verification |
 | **5. Check** | `references/5-check.md` + `references/design-craft.md` | Independent frontier reviewer, medium effort | Exploratory Mode Matrix + visual craft audit (read-only) |
@@ -61,7 +61,7 @@ Open any AI coding agent in your project repo and name **`workflow` + the stage*
 - **Feature Path (Big feature, existing app):** `Use workflow Feature Path to plan <feature>.`
 - **Fast Path (Small fix/feature):** `Use workflow Fast Path to <fix/add X>.`
 
-Each stage hands off through files (`docs/RESEARCH.md`, `docs/PLAN.md`, code/tests) and ends with a **5-bullet Executive Summary** plus a copy-pasteable **Next stage prompt** for your next fresh session.
+Each stage hands off through files (`docs/RESEARCH.md`, `docs/PLAN.md`, code/tests) and ends with a **short Executive Summary** (sized to the work) plus a copy-pasteable **Next stage prompt** for your next fresh session.
 
 ---
 

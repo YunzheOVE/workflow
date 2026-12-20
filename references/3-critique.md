@@ -15,4 +15,4 @@ Critique `docs/PLAN.md` (or `docs/plans/<feature>.md` on the Feature Path) again
 ## Output Format
 - Ranked findings by severity (**High / Medium / Low**), each citing the exact section/line of `docs/PLAN.md` and a concrete fix.
 - Send findings back to the Stage 2 Plan worker to fix (at most 2 rounds; skip round 2 if round 1 fixes are clean and explicit).
-- End with a **5-bullet Executive Summary** of what the critique caught and changed.
+- End with a **short Executive Summary** of what the critique caught and changed.

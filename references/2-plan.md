@@ -11,7 +11,7 @@ If the tech stack isn't already locked by the owner, present **2–3 realistic s
 - **Repo visibility:** public or private GitHub repo (public means every commit, including history, is world-readable).
 
 ## Step 2 — Deliverable: `docs/PLAN.md`
-Lead `docs/PLAN.md` with a **1-Page "How It Works" Architecture & Stack Card** (skimmable in 60 seconds):
+Lead `docs/PLAN.md` with a **concise "How It Works" Architecture & Stack Summary** (skimmable in 60 seconds):
 - **Stack & Why:** 5-row table (Framework, Styling/UI, State/Logic, Persistence/Backend, Hosting/External APIs) + key trade-offs accepted. State the hosting target and repo visibility.
 - **Data Flow:** concise 5–8 line ASCII diagram showing how data moves from UI -> stores/services -> storage/API.
 - **Folder Map:** 1 line per top-level `src/` folder so the owner always knows where everything lives.
@@ -29,4 +29,4 @@ Before coding starts, produce **both** (static visuals shown inline as screensho
 2. **Static layout previews of every main screen and panel** (landing screen, settings panel, primary lists/drawers, secondary sheets) so the owner approves layout, hierarchy, and panel density up front.
 
 ## Step 4 — Handoff
-Hand `docs/PLAN.md` to Stage 3 (Independent Critique) first. Fix critique findings before presenting the **5-bullet Executive Summary + 1-Page Stack Card + Visual Gate Pack** to the owner for approval.
+Hand `docs/PLAN.md` to Stage 3 (Independent Critique) first. Fix critique findings before presenting the **short Executive Summary + concise Stack Summary + Visual Gate Pack** to the owner for approval.

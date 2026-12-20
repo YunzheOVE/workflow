@@ -3,7 +3,7 @@
 **Goal:** Leave the owner with a clear high-level map of the finished app, get explicit push/deploy approval, confirm the live site works, clean up workspaces, and capture lessons.
 
 ## Step 1 — Final Docs & Repo Pruning (medium effort, or lightweight pass)
-- Refresh `README.md` to be clean, visual, and easy to skim—not overly technical: lead with what the app is about, a hero screenshot + 2–4 compact showcase screenshots (e.g. `.github/readme/`), short "Try it" bullets, Quick Start, and a brief plain-English "How it works". Link to `PRODUCT.md`, `DESIGN.md`, and `docs/PLAN.md` (which keeps the technical 1-Page Architecture & Stack Card) instead of crowding the README with diagrams or folder tables.
+- Refresh `README.md` to be clean, visual, and easy to skim—not overly technical: lead with what the app is about, a hero screenshot + 2–4 compact showcase screenshots (e.g. `.github/readme/`), short "Try it" bullets, Quick Start, and a brief plain-English "How it works". Link to `PRODUCT.md`, `DESIGN.md`, and `docs/PLAN.md` (which keeps the technical Architecture & Stack Summary) instead of crowding the README with diagrams or folder tables.
 - Refresh `DESIGN.md` and `PRODUCT.md` so they accurately match what shipped (no stale routes, dropped features, or old counts).
 - Prune any leftover scratch, milestone-log, sample, or rejected spike files and verify QA screenshot folders are git-ignored.
 
@@ -13,7 +13,7 @@ Re-run the **Security, secrets & repo cleanliness** step from `references/5-chec
 ## Step 3 — Owner Preview & Push Gate (Mandatory)
 - If the owner wants to test live first, start the production build on **port 3000**; if running inside Orca, open it in an Orca browser tab (`orca tab create --url http://localhost:3000/`), otherwise tell the owner `http://localhost:3000/` is ready.
 - Note the current live deployment (URL or commit) as the **rollback point** before anything ships.
-- Present a **5-bullet Executive Summary** (what shipped, verification results, target repo, its visibility & branch, host from the plan) and ask for explicit approval before pushing:
+- Present a **short Executive Summary** (what shipped, verification results, target repo, its visibility & branch, host from the plan) and ask for explicit approval before pushing:
   - Squash-merge to `main` (keeps git history clean and free of intermediate build churn), push, and deploy to the planned host (recommended)
   - Push feature branch first (preview deploy / PR)
   - Tweak something first

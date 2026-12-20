@@ -20,5 +20,5 @@
 5. **Visual & Craft Audit (do NOT rely only on script PASS/FAIL):** capture screenshots of every primary screen and open panel/sheet and check each against every **General Craft Habit** in `references/design-craft.md` (alignment, density, raw OS chrome, transitions, first-load and all-mode click feedback, layout stability, phone widths).
 
 ## Verdict & Fix Loop
-- Return a **5-bullet Executive Summary** + verdict (**PASS — ready for preview/ship** or **HOLD** with ranked High/Medium/Low findings and `file:line` evidence).
+- Return a **short Executive Summary** + verdict (**PASS — ready for preview/ship** or **HOLD** with ranked High/Medium/Low findings and `file:line` evidence).
 - Route fixes back to the appropriate coder (UI track vs core track). At most 2 fix rounds; if blockers remain after round 2, escalate to the owner.

@@ -15,7 +15,7 @@ Before the first stage in a session, check the global rules file your agent load
 - **Hand off through files, not chat history:** each stage runs in a fresh worker and passes state via `docs/RESEARCH.md`, `docs/PLAN.md`, and code/tests.
 - **Standalone manual handoff:** at the end of every stage, print a ready-to-paste 1-line **Next stage prompt** (e.g., `Use workflow Stage 2 (Plan). Chosen direction: <X>.`) so the owner can run the next stage manually in a fresh session without an orchestrator.
 - **Memory & capture (if an Obsidian wiki is configured):** if the session did not start with injected vault memory, read `hot.md` and `_meta/profile.md` before starting; before finishing any stage that changes files or establishes durable decisions/preferences, stage a quick note with the `wiki-capture` skill in quick mode (skip quietly if no wiki is configured).
-- **Keep the owner in control:** every stage ends with a **5-bullet Executive Summary** (decisions made, what changed, open risks, what needs deciding) so the owner never has to wade through long docs to steer. After coding a feature or change, always include a short, plain-English **"How it works under the hood"** walkthrough so the owner understands what was built without reading every diff.
+- **Keep the owner in control:** every stage ends with a **short Executive Summary**, sized to the work (decisions made, what changed, open risks, what needs deciding) so the owner never has to wade through long docs to steer. After coding a feature or change, always include a short, plain-English **"How it works under the hood"** walkthrough so the owner understands what was built without reading every diff.
 - **Ask before assuming:** never start Research on a fuzzy brief, and never lock a Plan without the owner choosing the direction, tech stack trade-offs, hosting, style, and screen/panel layouts.
 - **Ports & watching:** solo workers and owner previews use port **3000**; parallel workers each take their own port (`3000 + track number`: 3001, 3002, …), check it's free first, and stop their server when done. Inside Orca, hands-on browser work happens in a visible Orca browser tab so the owner can watch; scripted tests stay headless.
 - **No secrets or bloat in git:** never commit `.env*` files, API keys, tokens, credentials, bulk QA screenshots (`docs/screenshots/`), or throwaway milestone/spike scratch folders (`docs/status/`, `docs/samples/`, rejected `art/` spikes). Keep secrets in `.env.local` (git-ignored) and the host's environment settings; keep only durable docs and a few compact `README` showcase images in git.
@@ -25,7 +25,7 @@ Before the first stage in a session, check the global rules file your agent load
 ## Owner Gates (4 checkpoints)
 1. **Brief** — clarify goal, audience, platform, constraints before Research starts.
 2. **Direction** — pick product direction from Research before Planning starts.
-3. **Plan, Stack & Layouts** — approve the 1-page Architecture & Stack Card (with trade-offs, hosting and repo visibility), "Not in v1" cut list, 3 static style samples, and static layouts of every main screen & panel before any code is written.
+3. **Plan, Stack & Layouts** — approve the concise Architecture & Stack Summary (with trade-offs, hosting and repo visibility), "Not in v1" cut list, 3 static style samples, and static layouts of every main screen & panel before any code is written.
 4. **Ship** — approve the push and deploy to the host chosen in the Plan (once, at the end).
 
 ## Stage Router
