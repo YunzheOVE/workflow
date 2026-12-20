@@ -16,8 +16,8 @@
 4. **Browser click-through (desktop 1440×900, tablet 640–900px, phone 390×844 + 320px):**
    - Serve the production build on **port 3000** (when free). Run scripted Playwright acceptance checks **strictly headless** (never `--headed`—never pop up a desktop browser window). Inside Orca, do the exploratory click-through below in a **visible Orca browser tab** so the owner can watch. Stop the server when finished.
    - **Exploratory Mode × Interaction Matrix (mandatory):** do not only run coder-written happy-path scripts. Act like a real user clicking every interactive control and scene object across **every app mode** (e.g., idle, running, paused, break/secondary states), verifying a real **visual/pixel delta** in each mode (not just `localStorage` or DOM flags).
-   - Run the "While reviewing UI" skills and the **axe check** from `references/design-craft.md`.
-5. **Visual & Craft Audit (do NOT rely only on script PASS/FAIL):** capture screenshots of every primary screen and open panel/sheet and check each against every **General Craft Habit** in `references/design-craft.md` (alignment, density, raw OS chrome, transitions, first-load and all-mode click feedback, layout stability, phone widths).
+   - Run the "Reviewing UI" skills and the **axe check** from `references/design-craft.md`.
+5. **Visual & Craft Audit (do NOT rely only on script PASS/FAIL):** capture screenshots of every primary screen and open panel/sheet and review them through the `design-taste` lens and the **Owner's Recurring Preferences** in `references/design-craft.md`. Report what actually looks or feels off (alignment, density, raw OS chrome, transitions, click feedback across modes, layout stability, phone widths), not a pass/fail tick per item.
 
 ## Verdict & Fix Loop
 - Return a **short Executive Summary** + verdict (**PASS — ready for preview/ship** or **HOLD** with ranked High/Medium/Low findings and `file:line` evidence).

@@ -1,24 +1,26 @@
 # Design Craft & UI Verification Floor
 
-Applies to **any** UI planning, implementation, or review across all projects. This file is the **only** place the UI skill list lives; stage files point here.
+Applies to **any** UI planning, implementation, or review across all projects. This file is the **only** place the UI skill list lives; stage files point here. The design judgment itself (why details matter, what good feels like) lives in the `design-taste` skill. Read it for any UI work. This file covers which tools help and how to verify.
 
-## Mandatory Skills (Call Explicitly — Never Skip)
-Skill names are plain names; call them the way your agent does (see Shared Rules in `SKILL.md`).
-- **While building UI:** the `impeccable` skill (`context`, `craft-floor.md`, `animate`) and `emil-design-eng` (motion, drawers, popovers, press/hover states). Use the project's `shadcn` skill where installed and `vercel-react-best-practices` for React/Next performance.
-- **Before finishing any UI work:** run `impeccable` critique (`impeccable detect` + screenshot review) and `impeccable` polish across desktop and phone screenshots. Never defer polish to "later".
-- **While reviewing UI:** `impeccable` critique (`critique-rubric.md` + `impeccable detect`), `web-design-guidelines`, `emil-design-eng` + `impeccable` animate for motion, and the axe check below.
+## Skills That Help (use what the work calls for)
+Skill names are plain names; call them the way your agent does (see Shared Rules in `SKILL.md`). Scale the effort to the change: a one-line tweak needs a look at the result, not a full critique.
+- **Building UI:** `impeccable` (start with `context`; read `craft-floor.md` before UI edits; `animate` for motion) and `emil-design-eng` for motion and component feel (drawers, popovers, press and hover states). Use the project's `shadcn` skill where installed, and `vercel-react-best-practices` for React/Next performance.
+- **Before calling UI work done:** look at desktop and phone screenshots with fresh eyes. For anything beyond a small tweak, run an `impeccable` critique and polish pass (`impeccable detect` + screenshot review). Polish is part of the work, not a later phase.
+- **Reviewing UI:** `impeccable` critique (`critique-rubric.md` + `impeccable detect`), `web-design-guidelines`, `emil-design-eng` + `impeccable` animate for motion, and the axe check below.
 - **Browser driving & layout verification:** inside Orca, Orca's embedded browser (the `orca-cli` skill) for anything the owner may want to watch; `playwright-cli`, strictly headless, for scripted suites and `snapshot --boxes` alignment checks (see Previews & Browser Checks).
 - **Optional:** `impeccable` live for interactive variant picking when the owner asks.
 
-## General Craft Habits
-- **Visual warmth & cohesion:** one clear, intentional aesthetic per project (never generic boilerplate or mixed styles). Glass surfaces over scenes use a light veil + subtle blur + crisp top highlight and soft text shadow; never stack blurs.
-- **Calm density (no walls of controls):** split any settings or control panel with more than ~5 controls into clean tabs or sections so each view fits comfortably without scrolling.
-- **Dedicated space for primary lists:** queues, tasks, collections, or histories get their own spacious panel or view—never cram a full user list into a tiny popover.
-- **Zero raw OS chrome:** never use `[scrollbar-gutter:stable]` on styled side sheets, leave unstyled native OS scrollbars showing, or drop raw native `<select>` dropdowns onto custom-styled panels.
-- **Snappy, fluid transitions:** sheets, drawers, and modals must animate smoothly out of view (full off-screen slide + opacity fade, ~150–200 ms ease-out), never hanging visibly opaque while waiting to unmount. Press feedback (`scale(0.97)`), custom `ease-out` curves, no transition-property mismatches.
-- **Immediate visible feedback in every mode:** every clickable control or interactive scene object must produce an unmistakable visible reaction on click from **initial load (`p = 0`) AND across every app mode** (idle, running, paused, break), not only in `localStorage` or one happy-path state.
-- **Things stay put:** buttons, tabs, and headers never jump when state or content changes; pop-ups float over layouts without shifting them.
-- **Phone layout from the start:** verify both desktop (1440×900) and phone (390×844, plus 320px narrow check and tablet 640–900px header clearance).
+## Owner's Recurring Preferences
+Lessons from past corrections, each with the reason behind it. Treat them as strong defaults: break one only when the project clearly calls for it, and say so.
+- **One intentional aesthetic per project.** Mixed or boilerplate styles read as unfinished. For glass over scenes, the owner likes a light veil, subtle blur, a crisp top highlight and soft text shadow. Stacked blurs turn muddy.
+- **Calm density.** When a settings or control panel starts to feel like a wall (often past ~5 controls), group it into tabs or sections so each view fits without scrolling.
+- **Primary lists get real room.** Queues, tasks, collections and histories deserve their own panel or view. A full list crammed into a popover feels like an afterthought.
+- **No raw OS chrome on custom surfaces.** Unstyled native scrollbars and raw `<select>` dropdowns on styled panels break the illusion. Style them, or use a component that fits (and skip `[scrollbar-gutter:stable]` on styled side sheets).
+- **Overlays leave cleanly.** Sheets, drawers and modals should feel instant and fully leave the screen: slide off and fade, typically around 150–200 ms with ease-out, never hanging half-visible while they unmount. Presses get subtle feedback, like a slight scale-down.
+- **Every control visibly responds, in every state.** A click should produce a reaction the user can see, from first load and in every app mode (idle, running, paused, break), not only in one happy path or in `localStorage`.
+- **Things stay put.** Buttons, tabs and headers don't jump when content or state changes. Pop-ups float over the layout instead of pushing it.
+- **Design for phone from the start.** Check desktop (1440×900), phone (390×844 plus a 320px narrow check) and tablet (640–900px, where headers often collide).
+- **Photos are not sprites.** `image-rendering: pixelated` is for pixel art only. Screenshots and photos use `image-rendering: auto` and display near their captured width, or the text becomes unreadable.
 
 ## Accessibility Check (axe)
 - Preferred: add `@axe-core/playwright` as a dev dependency and, in a headless Playwright test per primary screen and open panel, run `const results = await new AxeBuilder({ page }).analyze()`; fail on any `serious` or `critical` violation.
@@ -34,4 +36,4 @@ Skill names are plain names; call them the way your agent does (see Shared Rules
 - **Design options before coding:** show static visuals inline as screenshots (or Artifacts)—never ask the owner to spin up a localhost page just to look at a mockup.
 
 ## Keep This Learning
-When the owner corrects a general UI habit that could have prevented a mistake, add or sharpen one concise general rule here so every future agent inherits it.
+When the owner corrects something, put general taste lessons (why a detail matters) in the `design-taste` skill, and recurring project-workflow preferences or tooling habits here. Write each as intent + reason + one example, not an absolute rule.

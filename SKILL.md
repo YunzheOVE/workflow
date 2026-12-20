@@ -5,7 +5,7 @@ description: End-to-end build workflow for new apps and features (research, plan
 
 # App Build Workflow
 
-Follow **only** the stage requested. Read that stage's file in `references/` before starting and ignore the other stages. For any UI design, coding, or review work, also read `references/design-craft.md`.
+Follow **only** the stage requested. Read that stage's file in `references/` before starting and ignore the other stages. For any UI design, coding, or review work, also read `references/design-craft.md` and the `design-taste` skill.
 
 ## First-Time Setup (Offer Once)
 Before the first stage in a session, check the global rules file your agent loads every session (e.g. `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, or your agent's equivalent). If it doesn't mention `workflow`, offer once to add the starter lines from `templates/AGENTS.md` (in this skill's folder). On a yes, merge them into the existing file (never overwrite, skip anything already covered) and show what changed. On a no, carry on without asking again this session.

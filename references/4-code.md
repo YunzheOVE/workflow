@@ -11,7 +11,7 @@
    - Bundle related features onto one worker sequentially (e.g. one UI worker builds multiple panels/layout rather than 1 worker per panel).
    - Parallelize only substantial, genuinely independent tracks (max 3–4 concurrent workers per wave), each in its own top-level worktree/branch with explicit non-overlapping file ownership.
    - Merge backend/core wave before starting dependent UI waves.
-3. **UI skills (every frontend worker):** apply the "While building UI" and "Before finishing any UI work" skills from `references/design-craft.md`.
+3. **UI skills (every frontend worker):** follow "Building UI" and "Before calling UI work done" in `references/design-craft.md`, with the `design-taste` skill as the judgment behind them.
 4. **Verify before reporting (no per-milestone review check):**
    - Write small, focused unit tests for real business logic, state machines, and migrations.
    - Run typecheck, lint, unit tests, and production build.
